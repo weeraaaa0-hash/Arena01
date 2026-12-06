@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Plus Jakarta Sans', 'Chakra Petch', sans-serif;
+    background-color: #090d16;
+  }
+}
+
+.font-display {
+  font-family: 'Chakra Petch', sans-serif;
+}
+
+@keyframes damageFloat {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -20%) scale(0.55);
+  }
+  16% {
+    opacity: 1;
+    transform: translate(-50%, -55%) scale(1.22);
+  }
+  34% {
+    opacity: 1;
+    transform: translate(-50%, -80%) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -175%) scale(0.92);
+  }
+}
+
+@keyframes critFloat {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -15%) scale(0.45) rotate(-4deg);
+  }
+  14% {
+    opacity: 1;
+    transform: translate(-50%, -62%) scale(1.42) rotate(2deg);
+  }
+  30% {
+    opacity: 1;
+    transform: translate(-50%, -90%) scale(1.12) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -205%) scale(0.96);
+  }
+}
+
+.animate-damage-float {
+  animation: damageFloat 1.05s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-crit-float {
+  animation: critFloat 1.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}

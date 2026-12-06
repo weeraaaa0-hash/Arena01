@@ -1,0 +1,6 @@
+{
+  "name": "Aetherion Elemental Arena",
+  "description": "Third-person 3D elemental combat training game with realistic procedural human character animation, five elemental skills with dynamic VFX, and real-time damage testing against physics-reactive training dummies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
